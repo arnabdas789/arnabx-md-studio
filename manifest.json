@@ -1,1 +1,8 @@
-{"name": "\ud83d\udcdd ArnabX Markdown Studio", "short_name": "\ud83d\udcdd ArnabX Markdown Studio", "start_url": "./", "display": "standalone"}
+{
+  "name": "Md Studio",
+  "short_name": "Md Studio",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8"
+}
