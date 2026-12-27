@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>📝 ArnabX Markdown Studio</title><link rel="manifest" href="manifest.json"><meta name="description" content="Real-time Markdown-to-HTML compiler & live preview studio."><style>*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}body{background:#050811;color:#f8fafc;padding:1.5rem;max-width:900px;margin:auto}.card{background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:1.4rem;margin-top:1.2rem}input,textarea,button{width:100%;padding:0.7rem;margin-top:0.6rem;border-radius:8px;border:1px solid #334155;background:#050811;color:#fff}button{background:#0284c7;border:none;font-weight:700;cursor:pointer}pre{background:#050811;padding:0.8rem;border-radius:8px;border:1px solid #1e293b;overflow-x:auto}</style></head><body><h1>📝 ArnabX Markdown Studio</h1><p style="color:#94a3b8;font-size:0.9rem">Real-time Markdown-to-HTML compiler & live preview studio.</p><div class="card"><h2>📝 Live Markdown Compiler</h2>
+     <textarea id="mdIn" rows="4" oninput="renMd()"># Hello ArnabX\n- **24 Pillars** live\n- Built on `Termux`</textarea>
+     <div id="mdOut" style="margin-top:0.8rem;padding:1rem;background:#050811;border-radius:8px;border:1px solid #1e293b"></div>
+     <script>
+       function renMd(){
+         let h=mdIn.value.replace(/^# (.*$)/gm,'<h3>$1</h3>').replace(/\*\*(.*?)\*\*/g,'<b>$1</b>').replace(/`(.*?)`/g,'<code style="color:#38bdf8">$1</code>').replace(/^- (.*$)/gm,'<li>$1</li>');
+         mdOut.innerHTML=h;
+       } renMd();
+     </script></div><footer style="margin-top:2rem;padding-top:1rem;border-top:1px solid #1e293b;text-align:center;font-size:0.82rem;color:#94a3b8">🌐 Part of the <a href="https://arnabdas789.github.io/arnabx-ecosystem-hub/" style="color:#38bdf8">24-Pillar ArnabX Ecosystem</a></footer><script src="palette.js"></script></body></html>
